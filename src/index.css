@@ -6,13 +6,31 @@
   --color-text:         #e8eaf0;
   --color-text-muted:   #7a8099;
   --color-accent:       #4ade80;
-  --color-accent-dim:   #166534;
+  --color-accent-hover: #86efac;
+  --color-button-text:  #0f1117;
   --color-read-bg:      #052e16;
   --color-read-text:    #86efac;
   --color-unread-bg:    #1e2130;
   --color-unread-text:  #7a8099;
   --color-error:        #f87171;
   --radius:             6px;
+}
+
+[data-theme="light"] {
+  --color-bg:           #f4f6f8;
+  --color-surface:      #ffffff;
+  --color-surface-hover:#eef2f6;
+  --color-border:       #dde3ec;
+  --color-text:         #1a1d27;
+  --color-text-muted:   #64748b;
+  --color-accent:       #16a34a;
+  --color-accent-hover: #15803d;
+  --color-button-text:  #ffffff;
+  --color-read-bg:      #dcfce7;
+  --color-read-text:    #166534;
+  --color-unread-bg:    #f1f5f9;
+  --color-unread-text:  #64748b;
+  --color-error:        #dc2626;
 }
 
 *, *::before, *::after {

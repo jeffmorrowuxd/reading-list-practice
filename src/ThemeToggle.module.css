@@ -1,0 +1,15 @@
+.toggle {
+  padding: 6px 14px;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.toggle:hover {
+  color: var(--color-text);
+  border-color: var(--color-text-muted);
+}
