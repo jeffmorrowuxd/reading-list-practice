@@ -1,0 +1,30 @@
+:root {
+  --color-bg:           #0f1117;
+  --color-surface:      #1a1d27;
+  --color-surface-hover:#21263a;
+  --color-border:       #2a2f45;
+  --color-text:         #e8eaf0;
+  --color-text-muted:   #7a8099;
+  --color-accent:       #4ade80;
+  --color-accent-dim:   #166534;
+  --color-read-bg:      #052e16;
+  --color-read-text:    #86efac;
+  --color-unread-bg:    #1e2130;
+  --color-unread-text:  #7a8099;
+  --color-error:        #f87171;
+  --radius:             6px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
